@@ -1,20 +1,14 @@
 package level2;
 import java.util.Scanner;
 
-public class Bonus {
+public class Table {
     public static void main(String[] args){
         Scanner input = new Scanner(System.in);
-        System.out.print("Enter the salary: ");
-        double salary = input.nextDouble();
-        double bonus;
-        System.out.println("Enter the years of service: ");
-        int yearsOfService = input.nextInt();
-        if(yearsOfService >= 5){
-            bonus = 0.5*salary;
-        }else{
-            bonus = 0;
+        System.out.print("Enter a number: ");
+        int number = input.nextInt();
+        for(int i = 6; i<=9; i++){
+            System.out.println(number + " * " + i + " = " + (number*i));
         }
-        System.out.println("The bonus is: " + bonus);
         input.close();
     }
 }
