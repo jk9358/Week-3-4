@@ -1,14 +1,24 @@
-package level2;
+package levle3;
 import java.util.Scanner;
 
-public class Table {
+public class Prime {
     public static void main(String[] args){
         Scanner input = new Scanner(System.in);
         System.out.print("Enter a number: ");
         int number = input.nextInt();
-        for(int i = 6; i<=9; i++){
-            System.out.println(number + " * " + i + " = " + (number*i));
+        boolean isPrime = true;
+        if(number <= 1){
+            isPrime = false;
+        } else {
+            for(int i = 2; i <= Math.sqrt(number); i++){
+                if(number % i == 0){
+                    isPrime = false;
+                    break;
+                }
+            }
         }
+        if(isPrime){System.out.println("The number " + number + " is prime number");}
+        else{System.out.println("The number " + number + " is not a prime number");}
         input.close();
     }
 }
